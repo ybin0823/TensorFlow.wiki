@@ -1,0 +1,1 @@
+https://academy.realm.io/posts/swift-developer-on-machine-learning-try-swift-2017-gallagher/
